@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FG Apps — Everyday tools for iPhone</title>
+<meta name="description" content="Explore FG Apps for hybrid work, sunlight, training and cutting plans. 查看 FG Apps 的 iPhone 应用、使用帮助及隐私政策。">
+<link rel="icon" href="fg.svg">
+<script>
+function language(code,save=false){
+ const zh=code==='zh';
+ document.documentElement.lang=zh?'zh-Hans':'en';
+ document.title=zh?'FG Apps － 日常实用工具':'FG Apps — Everyday tools for iPhone';
+ document.querySelectorAll('[data-choice]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.choice===code));
+ if(save)try{localStorage.setItem('fg-language',code)}catch{}
+}
+let pref=new URLSearchParams(location.search).get('lang');
+try{pref=pref||localStorage.getItem('fg-language')}catch{}
+language(['en','zh'].includes(pref)?pref:navigator.language.startsWith('zh')?'zh':'en')
+</script>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><a class="brand" href="./"><img src="fg.svg" alt="" width="40" height="40">FG Apps</a>
+<nav><a href="/fg-app-support/"><span>Support</span><span lang="zh">支持中心</span></a>
+<div class="toggle"><button data-choice="en" onclick="language('en',true)">EN</button><button data-choice="zh" onclick="language('zh',true)">中文</button></div></nav></header>
+<main>
+<section class="hero">
+<div class="intro">
+<h1><span>Everyday tools.<br><em>Made for iPhone.</em></span><span lang="zh">日常小事，<br><em>用 iPhone 搞定。</em></span></h1>
+<p><span>Keep track of office days, find a sunny spot or plan your next workout.</span><span lang="zh">记下到岗的日子，找一处有阳光的角落，安排下一次训练。</span></p>
+<a class="cta" href="#apps"><span>Explore the apps</span><span lang="zh">浏览应用</span> ↓</a>
+</div>
+<div class="scene" aria-hidden="true">
+<svg viewBox="0 0 560 400" fill="none">
+<defs><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffda80"/><stop offset="1" stop-color="#ff8968"/></linearGradient></defs>
+<g stroke="#31665f" stroke-width="1.3" opacity=".42" stroke-dasharray="5 8"><ellipse cx="280" cy="208" rx="248" ry="116" transform="rotate(-20 280 208)"/><ellipse cx="280" cy="208" rx="200" ry="163" transform="rotate(32 280 208)"/></g>
+<circle cx="281" cy="204" r="127" fill="url(#sun)"/>
+<clipPath id="edge"><circle cx="281" cy="204" r="127"/></clipPath>
+<g clip-path="url(#edge)">
+<path fill="#fbefcb" d="M146 241L213 167L255 208L318 119L428 237V360H146Z"/>
+<path fill="#5caea2" d="M146 247L213 167L195 215L216 204L255 208L318 119L304 182L326 168L420 245V360H146Z"/>
+<path fill="#176e67" d="M127 276Q217 179 306 241T446 222V350H127Z"/>
+<path fill="#112f37" d="M121 278Q219 314 290 258T430 210V357H121Z"/>
+<path stroke="#f4ffe3" stroke-width="5" d="M264 344C381 305 187 293 291 257"/>
+</g>
+<path stroke="#173e3c" stroke-width="3.5" d="M265 142q8 -3 15 4q3 -9 13 -10M183 66v26m-13 -13h26M466 249v28m-14 -14h28"/>
+<g fill="#16786f"><circle cx="83" cy="258" r="7"/><circle cx="378" cy="54" r="6"/></g>
+</svg>
+<img src="icons/DeskDays.png" alt=""><img src="icons/SunlightTracker.png" alt=""><img src="icons/WorkoutRhythm.png" alt=""><img src="icons/LinearCuttingOptimizer.png" alt="">
+</div></section>
+<section id="apps"><h2><span>Our apps</span><span lang="zh">应用系列</span></h2>
+<div class="grid">
+<article id="deskdays"><div class="title"><img width="74" height="74" src="icons/DeskDays.png" alt=""><h3><span>FG DeskDays</span><span lang="zh">FG DeskDays · 到岗记</span></h3></div>
+<p><span>Log office days, home days and leave. Check your office attendance against a weekly, monthly or custom quarterly target.</span><span lang="zh">记录到岗、居家和休假，按周、月或自定义季度查看到岗率。</span></p><div class="links"><a class="store" href="https://apps.apple.com/app/id6847845161">App Store ↗</a>
+<a href="/fg-app-support/deskdays/support.html"><span>Support</span><span lang="zh">使用帮助</span></a>
+<a href="/fg-app-support/deskdays/privacy.html"><span>Privacy</span><span lang="zh">隐私政策</span></a></div></article>
+<article id="sunlight-tracker"><div class="title"><img width="74" height="74" src="icons/SunlightTracker.png" alt=""><h3><span>Sunlight Tracker</span><span lang="zh">日照时间探测器</span></h3></div>
+<p><span>Scan the skyline from a window or balcony to estimate when direct sunlight will arrive and how long it will stay.</span><span lang="zh">从窗边或阳台扫描天际线，估算阳光何时照进来、能持续多久。</span></p><div class="links"><a class="store" href="https://apps.apple.com/app/id6846915137">App Store ↗</a>
+<a href="/fg-app-support/sunlight-tracker/support.html"><span>Support</span><span lang="zh">使用帮助</span></a>
+<a href="/fg-app-support/sunlight-tracker/privacy.html"><span>Privacy</span><span lang="zh">隐私政策</span></a></div></article>
+<article id="workout-rhythm"><div class="title"><img width="74" height="74" src="icons/WorkoutRhythm.png" alt=""><h3><span>FG Workout Rhythm</span><span lang="zh">FG 训练节奏</span></h3></div>
+<p><span>Set a different interval for each exercise. See what’s due today and mark each set of exercises as you go.</span><span lang="zh">为每个训练项目单独设定间隔，查看今天的计划，练完一项就记一项。</span></p><div class="links"><a class="store" href="https://apps.apple.com/app/id6842188529">App Store ↗</a>
+<a href="/fg-app-support/workout-rhythm/support.html"><span>Support</span><span lang="zh">使用帮助</span></a>
+<a href="/fg-app-support/workout-rhythm/privacy.html"><span>Privacy</span><span lang="zh">隐私政策</span></a></div></article>
+<article id="linear-cutting-optimizer"><div class="title"><img width="74" height="74" src="icons/LinearCuttingOptimizer.png" alt=""><h3><span>FG Linear Cut Optimizer</span><span lang="zh">线材切割优化</span></h3></div>
+<p><span>Enter stock lengths, required pieces and saw kerf. Get a cutting plan for bars, tubes and profiles with a breakdown of offcuts.</span><span lang="zh">输入原料长度、目标尺寸与锯缝宽度，生成棒材、管材或型材的切割方案，查看余料。</span></p><div class="links"><a class="store" href="https://apps.apple.com/app/id6843871229">App Store ↗</a>
+<a href="/fg-app-support/linear-cutting-optimizer/support.html"><span>Support</span><span lang="zh">使用帮助</span></a>
+<a href="/fg-app-support/linear-cutting-optimizer/privacy.html"><span>Privacy</span><span lang="zh">隐私政策</span></a></div></article>
+<article id="big-sign"><div class="title"><img width="74" height="74" src="icons/BigSign.png" alt=""><h3><span>FG Big Sign</span><span lang="zh">FG 亮个牌</span></h3></div>
+<p><span>Turn your iPhone into a full-screen sign. Show a name at arrivals or hold up a message across a crowd.</span><span lang="zh">把名字、号码或留言放大到整个屏幕，接机或在人群中找人时举起手机就能示意。</span></p><div class="links">
+<a href="/fg-app-support/big-sign/support.html"><span>Support</span><span lang="zh">使用帮助</span></a>
+<a href="/fg-app-support/big-sign/privacy.html"><span>Privacy</span><span lang="zh">隐私政策</span></a></div></article>
+</div></section></main>
+<footer><strong>© 2026 FG Apps</strong><a href="mailto:hifengge@outlook.com">hifengge@outlook.com ↗</a></footer>
+<script>language(document.documentElement.lang.slice(0,2))</script>
+</body></html>
